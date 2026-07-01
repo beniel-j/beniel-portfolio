@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import profileImg from "../assets/img/profile.jpeg"; // Ensure this is your cropped image
+import profileImg from "../assets/img/profile12.jpeg"; // Ensure this is your cropped image
 import { ArrowRightCircle } from 'react-bootstrap-icons';
 import 'animate.css';
 import TrackVisibility from 'react-on-screen';
